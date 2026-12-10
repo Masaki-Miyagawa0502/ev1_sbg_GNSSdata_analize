@@ -367,6 +367,5 @@ for csv_num in range(plot_count):
     ax.yaxis.set_major_locator(MaxNLocator(nbins=6))
     ax.set_title(f"GNSS comparison (N{csv_num + 1})", fontsize=20)
     ax.legend(loc="best", fontsize=16, framealpha=0.85)
-    ax.grid(True)
     plt.savefig(output_dir / f"measurement_N{csv_num + 1}_scatter.png", dpi=300, bbox_inches="tight")
     plt.close(fig)
